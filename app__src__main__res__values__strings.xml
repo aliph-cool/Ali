@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TASKFLOW</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="ok">OK</string>
+    <string name="done">Done</string>
+    <string name="restore">Restore</string>
+    <string name="settings_title">Settings</string>
+    <string name="archive_title">Archive</string>
+    <string name="required">Required</string>
+
+    <!-- Priority and urgency -->
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="priority_with_value">Priority: %1$s</string>
+    <string name="urgent_label">URGENT</string>
+
+    <!-- Countdown -->
+    <string name="cd_days_hours">%1$d d %2$d h left</string>
+    <string name="cd_hours_minutes">%1$d h %2$d min left</string>
+    <string name="cd_minutes">%1$d min left</string>
+    <string name="cd_overdue_days">Overdue by %1$d d</string>
+    <string name="cd_overdue_hours">Overdue by %1$d h</string>
+    <string name="cd_overdue_minutes">Overdue by %1$d min</string>
+
+    <!-- Home -->
+    <string name="stat_pending">Pending</string>
+    <string name="stat_urgent">Urgent</string>
+    <string name="stat_completed">Completed</string>
+    <string name="open_night_review">Open Night Review</string>
+    <string name="section_upcoming">Upcoming homework</string>
+    <string name="section_recent_completed">Recently completed</string>
+    <string name="view_archive">View archive</string>
+    <string name="empty_pending">No pending homework. Enjoy your evening!</string>
+    <string name="add_homework">Add homework</string>
+
+    <!-- Night review -->
+    <string name="review_title">Night Review</string>
+    <string name="review_count">Pending homework: %1$d</string>
+    <string name="review_urgent">%1$d urgent (due within 24 hours or overdue)</string>
+    <string name="review_empty">Nothing left to do tonight. Well done!</string>
+
+    <!-- Edit -->
+    <string name="edit_title_new">New homework</string>
+    <string name="edit_title_edit">Edit homework</string>
+    <string name="field_subject">Subject</string>
+    <string name="field_title">Title</string>
+    <string name="field_description">Description (optional)</string>
+    <string name="field_deadline">Deadline</string>
+    <string name="field_priority">Priority</string>
+    <string name="delete_confirm_title">Delete this homework?</string>
+    <string name="delete_confirm_body">This cannot be undone.</string>
+
+    <!-- Archive -->
+    <string name="archive_empty">No completed homework yet.</string>
+    <string name="completed_on">Completed %1$s</string>
+
+    <!-- Settings -->
+    <string name="settings_reminder">Nightly reminder</string>
+    <string name="settings_reminder_desc">Daily review of pending homework</string>
+    <string name="settings_time">Reminder time</string>
+    <string name="settings_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_show_titles">Show homework titles in the notification</string>
+    <string name="settings_system_notif">System notification settings</string>
+    <string name="perm_notif_title">Notifications are off</string>
+    <string name="perm_notif_body">Allow notifications so TASKFLOW can remind you at night.</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_exact_body">Exact alarms are not allowed, so the reminder may arrive a few minutes late.</string>
+    <string name="perm_exact_action">Allow exact timing</string>
+    <string name="test_notification">Send a test reminder now</string>
+    <string name="test_not_sent">No notification was sent. Check that you have pending homework and that notifications are allowed.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Nightly homework review</string>
+    <string name="notif_channel_desc">Daily reminder about pending homework</string>
+    <string name="notif_title">Homework to review tonight</string>
+    <string name="notif_text_count">You have %1$d pending homework</string>
+    <string name="notif_text_urgent">%1$d pending, %2$d urgent</string>
+
+    <!-- Appearance / extras -->
+    <string name="progress_done">%1$d of %2$d done</string>
+    <string name="streak_days">Streak: %1$d days</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="bg_espada">Night scene (wings, tail, rank number)</string>
+    <string name="bg_image">My own picture</string>
+    <string name="bg_plain">Plain</string>
+    <string name="bg_choose_image">Choose picture</string>
+    <string name="bg_remove_image">Remove picture</string>
+    <string name="settings_show_rank">Show rank badge</string>
+    <string name="settings_rank">Rank number</string>
+</resources>

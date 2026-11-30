@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TASKFLOW</string>
+
+    <!-- Umum -->
+    <string name="back">Kembali</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="ok">OK</string>
+    <string name="done">Selesai</string>
+    <string name="restore">Pulihkan</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="archive_title">Arsip</string>
+    <string name="required">Wajib diisi</string>
+
+    <!-- Prioritas dan urgensi -->
+    <string name="priority_low">Rendah</string>
+    <string name="priority_medium">Sedang</string>
+    <string name="priority_high">Tinggi</string>
+    <string name="priority_with_value">Prioritas: %1$s</string>
+    <string name="urgent_label">MENDESAK</string>
+
+    <!-- Hitung mundur -->
+    <string name="cd_days_hours">%1$d hari %2$d jam lagi</string>
+    <string name="cd_hours_minutes">%1$d jam %2$d mnt lagi</string>
+    <string name="cd_minutes">%1$d mnt lagi</string>
+    <string name="cd_overdue_days">Terlambat %1$d hari</string>
+    <string name="cd_overdue_hours">Terlambat %1$d jam</string>
+    <string name="cd_overdue_minutes">Terlambat %1$d mnt</string>
+
+    <!-- Beranda -->
+    <string name="stat_pending">Tertunda</string>
+    <string name="stat_urgent">Mendesak</string>
+    <string name="stat_completed">Selesai</string>
+    <string name="open_night_review">Buka Tinjauan Malam</string>
+    <string name="section_upcoming">PR mendatang</string>
+    <string name="section_recent_completed">Baru selesai</string>
+    <string name="view_archive">Lihat arsip</string>
+    <string name="empty_pending">Tidak ada PR tertunda. Selamat beristirahat!</string>
+    <string name="add_homework">Tambah PR</string>
+
+    <!-- Tinjauan malam -->
+    <string name="review_title">Tinjauan Malam</string>
+    <string name="review_count">PR tertunda: %1$d</string>
+    <string name="review_urgent">%1$d mendesak (tenggat dalam 24 jam atau terlambat)</string>
+    <string name="review_empty">Tidak ada yang tersisa malam ini. Kerja bagus!</string>
+
+    <!-- Ubah -->
+    <string name="edit_title_new">PR baru</string>
+    <string name="edit_title_edit">Ubah PR</string>
+    <string name="field_subject">Mata pelajaran</string>
+    <string name="field_title">Judul</string>
+    <string name="field_description">Deskripsi (opsional)</string>
+    <string name="field_deadline">Tenggat</string>
+    <string name="field_priority">Prioritas</string>
+    <string name="delete_confirm_title">Hapus PR ini?</string>
+    <string name="delete_confirm_body">Tindakan ini tidak dapat dibatalkan.</string>
+
+    <!-- Arsip -->
+    <string name="archive_empty">Belum ada PR yang selesai.</string>
+    <string name="completed_on">Selesai %1$s</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_reminder">Pengingat malam</string>
+    <string name="settings_reminder_desc">Tinjauan harian PR yang belum selesai</string>
+    <string name="settings_time">Jam pengingat</string>
+    <string name="settings_language">Bahasa</string>
+    <string name="lang_system">Bawaan sistem</string>
+    <string name="lang_en">English</string>
+    <string name="lang_id">Bahasa Indonesia</string>
+    <string name="settings_notifications">Notifikasi</string>
+    <string name="settings_show_titles">Tampilkan judul PR di notifikasi</string>
+    <string name="settings_system_notif">Pengaturan notifikasi sistem</string>
+    <string name="perm_notif_title">Notifikasi nonaktif</string>
+    <string name="perm_notif_body">Izinkan notifikasi agar TASKFLOW bisa mengingatkanmu di malam hari.</string>
+    <string name="perm_allow">Izinkan</string>
+    <string name="perm_exact_body">Alarm tepat waktu tidak diizinkan, sehingga pengingat bisa terlambat beberapa menit.</string>
+    <string name="perm_exact_action">Izinkan waktu tepat</string>
+    <string name="test_notification">Kirim pengingat uji sekarang</string>
+    <string name="test_not_sent">Tidak ada notifikasi yang dikirim. Pastikan ada PR tertunda dan notifikasi diizinkan.</string>
+
+    <!-- Notifikasi -->
+    <string name="notif_channel_name">Tinjauan PR malam</string>
+    <string name="notif_channel_desc">Pengingat harian tentang PR yang belum selesai</string>
+    <string name="notif_title">PR untuk ditinjau malam ini</string>
+    <string name="notif_text_count">Kamu punya %1$d PR yang belum selesai</string>
+    <string name="notif_text_urgent">%1$d tertunda, %2$d mendesak</string>
+
+    <!-- Tampilan / tambahan -->
+    <string name="progress_done">%1$d dari %2$d selesai</string>
+    <string name="streak_days">Beruntun: %1$d hari</string>
+    <string name="settings_appearance">Tampilan</string>
+    <string name="bg_espada">Pemandangan malam (sayap, ekor, nomor peringkat)</string>
+    <string name="bg_image">Gambar saya sendiri</string>
+    <string name="bg_plain">Polos</string>
+    <string name="bg_choose_image">Pilih gambar</string>
+    <string name="bg_remove_image">Hapus gambar</string>
+    <string name="settings_show_rank">Tampilkan lencana peringkat</string>
+    <string name="settings_rank">Nomor peringkat</string>
+</resources>
